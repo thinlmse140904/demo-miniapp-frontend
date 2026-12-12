@@ -1,0 +1,11 @@
+{
+  "app": {
+    "title": "V27 · Hàng chờ",
+    "headerColor": "#0f1923",
+    "textColor": "white",
+    "statusBar": "normal"
+  },
+  "listCSS": [],
+  "listSyncJS": [],
+  "listAsyncJS": []
+}
